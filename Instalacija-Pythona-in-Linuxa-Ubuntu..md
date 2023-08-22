@@ -6,6 +6,6 @@ Instalacija Linuxa:
 
 Instalacija Pythona na Linux sistemu:
  
-https://www.bing.com/videos/search?q=how+to+install+python+in+vs+code+linux&docid=603483273520485702&mid=E02151007EDDA93F774CE02151007EDDA93F774C&view=detail&FORM=VIRE
+`https://www.bing.com/videos/search?q=how+to+install+python+in+vs+code+linux&docid=603483273520485702&mid=E02151007EDDA93F774CE02151007EDDA93F774C&view=detail&FORM=VIRE`
 
 Po uspešni namestitvi je potrebno zagnati Redis ter Kafko.
