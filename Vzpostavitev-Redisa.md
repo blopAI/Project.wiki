@@ -53,18 +53,18 @@ Dobra praksa je vzpostaviti virtualno okolje. Če gre kaj narobe to nebo podrlo 
 
 **Pošlji posamezni storitvi ukaz za začetek izvajanja:**
 
-`$ python src/mng_srv.py ply_srv --start`
-`$ python src/mng_srv.py pds_dtc_srv --start`
-`$ python src/mng_srv.py usr_vsl_srv --start`
+`$ python src/mng_srv.py ply_srv --start`<br>
+`$ python src/mng_srv.py pds_dtc_srv --start`<br>
+`$ python src/mng_srv.py usr_vsl_srv --start`<br>
 
 Pošlji posamezni storitvi ukaz za konec izvajanja:
 
-`$ python src/mng_srv.py usr_vsl_srv --stop`
-`$ python src/mng_srv.py pds_dtc_srv --stop`
-`$ python src/mng_srv.py ply_srv --stop`
+`$ python src/mng_srv.py usr_vsl_srv --stop`<br>
+`$ python src/mng_srv.py pds_dtc_srv --stop`<br>
+`$ python src/mng_srv.py ply_srv --stop`<br>
 
 **Ustavi posamezno storitev:**
 
-`$ python src/mng_srv.py usr_vsl_srv --shutdown`
-`$ python src/mng_srv.py pds_dtc_srv --shutdown`
-`$ python src/mng_srv.py ply_srv --shutdown`
+`$ python src/mng_srv.py usr_vsl_srv --shutdown`<br>
+`$ python src/mng_srv.py pds_dtc_srv --shutdown`<br>
+`$ python src/mng_srv.py ply_srv --shutdown`<br>
