@@ -46,9 +46,9 @@ Dobra praksa je vzpostaviti virtualno okolje. Če gre kaj narobe to nebo podrlo 
 
 **Zaženi posamezno storitev v svojem terminalu:**
 
-`$ python src/ply_srv.py`
-`$ python src/pds_dtc_srv.py`
-`$ python src/usr_vsl_srv.py`
+`$ python src/ply_srv.py`<br>
+`$ python src/pds_dtc_srv.py`<br>
+`$ python src/usr_vsl_srv.py`<br>
 
 
 **Pošlji posamezni storitvi ukaz za začetek izvajanja:**
