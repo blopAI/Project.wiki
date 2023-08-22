@@ -6,11 +6,11 @@ Dobra praksa je vzpostaviti virtualno okolje. Če gre kaj narobe to nebo podrlo 
 
 **Ustvari virtualno okolje:**
 
-$ python3 -m venv .venv
+`$ python3 -m venv .venv`
 
 **Aktiviraj virtualno okolje:**
 
-$ source .venv/bin/activate
+`$ source .venv/bin/activate`
 
 **Namesti potrebne knjižnice:**
 - bo javilo v terminalo.
@@ -20,17 +20,17 @@ $ source .venv/bin/activate
 
 **Zaženi sliko podatkovne baze Redis v novem kontejnerju:**
 
-$ sudo docker run -d --rm --name redis -p 6379:6379 redis:7.0
+`$ sudo docker run -d --rm --name redis -p 6379:6379 redis:7.0`
 
 
 **Preveri status kontejnerja:**
 
-$ sudo docker container list
+`$ sudo docker container list`
 
 
 **Ustavi kontejner:**
 
-$ sudo docker container stop redis
+`$ sudo docker container stop redis`
 
 
 # gRPC
@@ -38,7 +38,7 @@ $ sudo docker container stop redis
 
 **Generiraj osnovno kodo strežnika in odjemalca za posamezno storitev:**
 
-$ make -B
+`$ make -B`
 
 
 # Posamezne storitve:
@@ -46,25 +46,25 @@ $ make -B
 
 **Zaženi posamezno storitev v svojem terminalu:**
 
-$ python src/ply_srv.py
-$ python src/pds_dtc_srv.py
-$ python src/usr_vsl_srv.py
+`$ python src/ply_srv.py`
+`$ python src/pds_dtc_srv.py`
+`$ python src/usr_vsl_srv.py`
 
 
 **Pošlji posamezni storitvi ukaz za začetek izvajanja:**
 
-$ python src/mng_srv.py ply_srv --start
-$ python src/mng_srv.py pds_dtc_srv --start
-$ python src/mng_srv.py usr_vsl_srv --start
+`$ python src/mng_srv.py ply_srv --start`
+`$ python src/mng_srv.py pds_dtc_srv --start`
+`$ python src/mng_srv.py usr_vsl_srv --start`
 
 Pošlji posamezni storitvi ukaz za konec izvajanja:
 
-$ python src/mng_srv.py usr_vsl_srv --stop
-$ python src/mng_srv.py pds_dtc_srv --stop
-$ python src/mng_srv.py ply_srv --stop
+`$ python src/mng_srv.py usr_vsl_srv --stop`
+`$ python src/mng_srv.py pds_dtc_srv --stop`
+`$ python src/mng_srv.py ply_srv --stop`
 
 **Ustavi posamezno storitev:**
 
-$ python src/mng_srv.py usr_vsl_srv --shutdown
-$ python src/mng_srv.py pds_dtc_srv --shutdown
-$ python src/mng_srv.py ply_srv --shutdown
+`$ python src/mng_srv.py usr_vsl_srv --shutdown`
+`$ python src/mng_srv.py pds_dtc_srv --shutdown`
+`$ python src/mng_srv.py ply_srv --shutdown`
