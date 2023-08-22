@@ -26,3 +26,5 @@ Zagnali boste predvajalnik videa.
 **python con_visualization.py**
 
 Izris, javljanje opozoril, da je zaznan nevaren objekt.
+
+**Podrobne funkcionalnosti so objavljene v dokumentaciji!**
