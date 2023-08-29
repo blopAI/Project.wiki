@@ -10,7 +10,10 @@ To so preizkušene konfiguracije nad katerimi delujejo. Naj omenimo da Yolo ni p
 
 **Arhitektura**
 
-<img width="610" alt="Screenshot 2023-08-29 at 14 39 59" src="https://github.com/blopAI/Project/assets/116192633/e865eb15-f675-42d3-bb1f-eaf010d95663">
+<img width="610" alt="Screenshot 2023-08-29 at 14 43 09" src="https://github.com/blopAI/Project/assets/116192633/1332aff5-9395-482f-b026-bd95749b31f8">
+
+
+
 
 
 
