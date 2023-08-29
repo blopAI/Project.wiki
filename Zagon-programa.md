@@ -27,8 +27,6 @@ Zagnali boste predvajalnik videa.
 
 Izris, javljanje opozoril, da je zaznan nevaren objekt.
 
-**Podrobne funkcionalnosti so objavljene v dokumentaciji!**
-
 **Če ste pravilno sledili navodilom bi naj vaša trenutna postavitev izgledla takole:**
 
 <img width="1116" alt="Screenshot 2023-08-29 at 15 02 50" src="https://github.com/blopAI/Project/assets/116192633/0695e42c-e006-4903-97ef-3db07a0234b6">
@@ -39,4 +37,4 @@ Vredno je omeniti, da sta zgornja dva terminala za komunikacijski kanal Kafke (Z
 
 <img width="1475" alt="Screenshot 2023-08-29 at 14 58 09" src="https://github.com/blopAI/Project/assets/116192633/76a5c9f3-d259-4e8b-aa48-bd17f75e572f">
 
-
+**Podrobne funkcionalnosti so objavljene v dokumentaciji!**
