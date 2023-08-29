@@ -27,6 +27,8 @@ Zagnali boste predvajalnik videa.
 
 Izris, javljanje opozoril, da je zaznan nevaren objekt.
 
+# Končna postavitev:
+
 **Če ste pravilno sledili navodilom bi naj vaša trenutna postavitev izgledla takole:**
 
 <img width="1116" alt="Screenshot 2023-08-29 at 15 02 50" src="https://github.com/blopAI/Project/assets/116192633/0695e42c-e006-4903-97ef-3db07a0234b6">
