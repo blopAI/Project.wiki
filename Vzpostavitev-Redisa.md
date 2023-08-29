@@ -1,6 +1,6 @@
 **Ob prenosu programa, se navigirajte v mapo projekt. Ko ste v mapi projekt sledite naslednjim instrukcijam.**
 
-# Ustvaritev virtualnega okolja
+# Ustvaritev virtualnega okolja:
 
 Dobra praksa je vzpostaviti virtualno okolje. Če gre kaj narobe to nebo podrlo strukture ostalih programov, ki morda niso navezujoči na ta del:
 
