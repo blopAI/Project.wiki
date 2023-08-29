@@ -6,3 +6,11 @@
 To so preizkušene konfiguracije nad katerimi delujejo. Naj omenimo da Yolo ni podprt na novejših m1 procesorjih in smo zaradi tega trening izvedli na sistemu z zgoraj navedenimi Intelovimi in AMDjevimi procesorji. Program ni specifičen na zgoraj navedene procesorje in zagotovo deluje tudi na ostalih sistemih kot so **(i7 2700k, ryzen 7 1600x …)** nemoremo pa potrditi, da deluje na kakšnih arm procesorji. Prav tako je pogoj za delovanje programa uporaba operacijskega sistema Linux z ustreznimi knjižnicami. Te knjižnice so: Pytorch, numpy, Kafka, Redis … . 
 
 **SmartGuard pro je dokaj procesorkso zahteven program saj pretvarja 3D modele v točke, zato priporočamo, uporabe vsaj 4 jedernega procesorja.**
+
+
+**Arhitektura **
+
+<img width="610" alt="Screenshot 2023-08-29 at 14 39 59" src="https://github.com/blopAI/Project/assets/116192633/e865eb15-f675-42d3-bb1f-eaf010d95663">
+
+
+
