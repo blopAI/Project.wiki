@@ -36,7 +36,7 @@ vidimo ce se je kontejenr pravilno zagnal, Če vam ne kaže, kdaj ste ga zagnali
 `$ sudo docker container stop redis`
 
 
-# gRPC
+# gRPC:
 
 
 **Generiraj osnovno kodo strežnika in odjemalca za posamezno storitev:**
