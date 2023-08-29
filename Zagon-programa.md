@@ -28,3 +28,4 @@ Zagnali boste predvajalnik videa.
 Izris, javljanje opozoril, da je zaznan nevaren objekt.
 
 **Podrobne funkcionalnosti so objavljene v dokumentaciji!**
+
