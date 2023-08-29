@@ -27,6 +27,9 @@ Dobra praksa je vzpostaviti virtualno okolje. Če gre kaj narobe to nebo podrlo 
 
 `$ sudo docker container list`
 
+vidimo ce se je kontejenr pravilno zagnal, Če vam ne kaže, kdaj ste ga zagnali je nekaj narobe.
+
+<img width="769" alt="Screenshot 2023-08-29 at 15 09 26" src="https://github.com/blopAI/Project/assets/116192633/c8fd2b2a-2c59-4ee1-a7c0-d1bcb0c3be33">
 
 **Ustavi kontejner:**
 
