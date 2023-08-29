@@ -8,7 +8,7 @@ To so preizkušene konfiguracije nad katerimi delujejo. Naj omenimo da Yolo ni p
 **SmartGuard pro je dokaj procesorkso zahteven program saj pretvarja 3D modele v točke, zato priporočamo, uporabe vsaj 4 jedernega procesorja.**
 
 
-**Arhitektura **
+** Arhitektura **
 
 <img width="610" alt="Screenshot 2023-08-29 at 14 39 59" src="https://github.com/blopAI/Project/assets/116192633/e865eb15-f675-42d3-bb1f-eaf010d95663">
 
